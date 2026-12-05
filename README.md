@@ -1,5 +1,9 @@
 # Qwen Image Edit 2511 ComfyUI One-Click
 
+![Qwen Image Edit 2511 ComfyUI One-Click](docs/banner.png)
+
+**[Deploy on Runpod](https://console.runpod.io/deploy?template=r1fg429s5w)** · New to Runpod? Start with the [short guide](docs/runpod-readme.md).
+
 [![Runpod](https://api.runpod.io/badge/acdevmedia/comfy-qwenedit)](https://console.runpod.io/hub/listing/acdevmedia/comfy-qwenedit)
 
 Qwen-Image-Edit-2511 running in ComfyUI: instruction-based image editing with strong identity consistency, multi-person fusion and up to three reference images. Weights are **Apache 2.0** and published ungated by Qwen, and packaged for ComfyUI by Comfy-Org, so there is no access agreement, no mandatory token, and no licence barrier to commercial use.
